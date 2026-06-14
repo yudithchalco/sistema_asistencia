@@ -1,0 +1,8 @@
+streamlit
+pandas
+openpyxl
+pywhatkit
+matplotlib
+plotly
+schedule
+reportlab
